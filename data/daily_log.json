@@ -4,7 +4,7 @@
     "goal_time": "1:24-1:27 committed (1:20 dream, 1:22 stretch)",
     "race_date": "2026-10-31",
     "schema_note": "One object per day. `wellness` and `activity` are pulled metrics; `score`+`components` per DAY_SCORE.md; `entry` is the coach's read; `prediction`/`pred_half` is the projected half time. reviewed=false means routine-drafted, not yet human-amended.",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "scoring": "probability-change model (DAY_SCORE.md): score=ΔP(1:20), score_committed=ΔP(1:25) — INDEPENDENT trajectories that diverge (neither always higher); 60=neutral; equal-100 ceilings; magnitude discipline; green-recovery floor; decoupling weighted by run type; Pacific tz",
     "timezone": "athlete US Pacific (UTC-8/-7); Intervals stores UTC but start_date_local is Pacific; evening runs cross midnight UTC",
     "prob_model": "p_120/p_125 = P(hit goal if raced TODAY at current fitness) per DAY_SCORE.md. Both round to ~0% through base phase BY DESIGN — the live signal is pred_half falling toward the goal lines.",
@@ -4265,7 +4265,7 @@
       "dow": "Tue",
       "status": "prescribed",
       "reviewed": false,
-      "provisional": true,
+      "provisional": false,
       "planned": "Rest: no club tonight, no running, no strides, and no walking for exercise beyond ordinary daily movement; keep steps near your ~6,000–7,500 baseline. Gates when the night syncs: sleep and HRV can only downgrade this, never upgrade it. This morning's early resting HR of 54 sits above the 52 relapse line. If it finalises above 52, or HRV reads under 64, book a doctor's check this week and stay on rest until you have been seen. If you feel unwell at all (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen sooner. The first run still needs medical clearance plus two consecutive clean mornings (resting HR ≤50, HRV ≥78, sleep ≥7 h). Today counts as the first only if resting HR finalises at 50 or lower, so Wednesday Dec 2 is the earliest, and only if today and Wednesday both clear: 20 min easy, flat, at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it.",
       "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 54, so this plan is provisional, with gates. An early read has finalised lower before (54 to 50 on Nov 22), so 54 is not yet a confirmed crossing. The restart could not start today whatever the final numbers: it needs two consecutive clean mornings, and Monday failed (HRV 75, resting HR 52). Resting HR has sat at 50–52 for four mornings and reads 54 today, against your 46–48 floor, with ATL at 0.0 since Oct 13: nothing in training explains it. HRV's 7-day average is 75, 12 under your ~87 baseline. Tuesday is club night, and club is the last session to come back, not the first. CTL 7.5, form +7.5, 49 days since the last run: there is no fitness to protect, and rest costs nothing. Medical clearance remains the one gate the data cannot show.",
       "wellness": {
@@ -4273,8 +4273,114 @@
         "atl": 0.0,
         "form": 7.5,
         "rampRate": -1.4,
+        "hrv": 70,
+        "restingHR": 52,
+        "sleepSecs": 25380,
+        "sleepScore": 84,
+        "sleepQuality": 2,
+        "vo2max": 56.0,
+        "weight": null
+      },
+      "activity": null,
+      "score": 58,
+      "score_committed": 59,
+      "bar_phase": "taper",
+      "delta_p": "slightly lowered: rest and no club as prescribed, sleep held, but HRV fell back to 70, resting HR a fourth morning at 52, and a third big day on your feet",
+      "p_120": 0.0,
+      "p_125": 0.01,
+      "pred_half": "1:31:30",
+      "prob_note": "Raced-today readout: no new fitness evidence, projection held at 1:31:30. CTL 7.5 against the 37.4 peak on Sep 6, 49 days since the last run. P(1:25) ~1%, P(1:20) ~0%. The hold reflects missing evidence, not a measurement: with every week off the true number keeps getting slower, and the next run is what re-anchors it.",
+      "entry": "No run recorded; forty-ninth day since the last run. Rest with no club was the prescription and no activity synced. Resting HR finalised at 52 from an early 54: on the relapse line, not over it, so the book-a-check trigger did not fire on the numbers. It is the fourth straight morning at 52 and the fifth at 50 or above, against your 46–48 floor, with ATL at 0.0 since Oct 13. HRV 70, 8 under the 78 gate and 17 under your ~87 baseline; Monday's 75 did not hold (69, 71, 70, 75, 70). Sleep 7h03m, score 84, quality 2, passed its gate. The plan asked for steps near your baseline. Steps were 14,863 with 51 floors, the third day in four above 13,900 and about double the ~6,000–7,500 baseline. That is not training load, but it is not the quiet day either, and the data shows high-step days followed by flat or worse mornings, not the cause. VO2max read 56, up from 55; it updates on non-running days and says nothing about running fitness. Ten-day HRV: 76, 98, 81, 76, 85, 69, 71, 70, 75, 70; resting HR 50, 46, 47, 47, 48, 50, 52, 52, 52, 52. CTL 7.5, form +7.5.",
+      "note_next": "Wednesday Dec 2: rest. Tuesday failed HRV and resting HR, so the two-clean-mornings restart cannot begin before Thursday's morning, and needs clearance. Keep steps near your baseline. If resting HR finalises above 52 or HRV under 64, book the check this week. Tell me what the check found, what happened on Oct 31, and what the next goal is so the plan can be reset.",
+      "stream_read": {
+        "_method": "no activity recorded — nothing to segment",
+        "activities": 0,
+        "verified": "Intervals returned no activity for 2026-12-01 Pacific (window 2026-11-29 to 2026-12-03 checked, UTC neighbours included); a 2026-10-10 to 2026-12-03 pull shows the 2026-10-13 club night as the latest run on record.",
+        "rest_day": true,
+        "steps": 14863,
+        "floors_climbed": 51,
+        "gates_vs_prescription": "The prescription was rest with no club and steps near the ~6,000–7,500 baseline. No activity was recorded, which matches the rest; steps of 14,863 do not match the baseline.",
+        "relapse_line": "Resting HR finalised at 52 from an early read of 54: on the relapse line, not above it. HRV 70 stayed above the 64 trigger. Neither number tripped the book-a-check trigger.",
+        "restart_gates": "HRV 70 failed the ≥78 gate; resting HR 52 failed the ≤50 gate, the fourth morning in a row at 52; sleep 7h03m (score 84, quality 2) passed the ≥7 h gate.",
+        "on_feet": "14,863 steps and 51 floors, the most floors in the last ten days and the third day in four above 13,900 steps (13,903, 16,713, 7,957, 14,863), about double the baseline. No training load in Intervals (ATL 0.0).",
+        "marker_pattern": "Monday's HRV rise to 75 did not hold: 69, 71, 70, 75, 70 over five mornings. Resting HR 50, 52, 52, 52, 52 against a 46–48 floor.",
+        "vo2max_note": "Garmin VO2max read 56, up from 55. It updates on high-step days with no run recorded, so it is not a running-fitness reading and is not used for the projection.",
+        "hrv_trend": [
+          76,
+          98,
+          81,
+          76,
+          85,
+          69,
+          71,
+          70,
+          75,
+          70
+        ],
+        "rhr_trend": [
+          50,
+          46,
+          47,
+          47,
+          48,
+          50,
+          52,
+          52,
+          52,
+          52
+        ],
+        "trend_dates": "2026-11-22 to 2026-12-01"
+      },
+      "prediction": "1:31:30",
+      "prediction_prev": "1:31:30",
+      "components": [
+        {
+          "label": "No run — rest and no club was the prescription",
+          "delta": 0,
+          "cat": "context"
+        },
+        {
+          "label": "Rest taken as prescribed; club skipped",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "Sleep 7h03m, score 84, quality 2 — passed its gate",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "HRV back to 70; resting HR 52, the fourth straight morning on the relapse line",
+          "delta": -2,
+          "cat": "lowerer"
+        },
+        {
+          "label": "14,863 steps and 51 floors against a plan that asked for baseline steps",
+          "delta": -1,
+          "cat": "lowerer"
+        },
+        {
+          "label": "Forty-ninth day since the last run; CTL 7.5",
+          "delta": -1,
+          "cat": "lowerer"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "status": "prescribed",
+      "reviewed": false,
+      "provisional": true,
+      "planned": "Rest: no running, no strides, and no walking for exercise beyond ordinary daily movement; keep steps near your ~6,000–7,500 baseline, which three of the last four days have doubled. Gates when the night syncs: sleep and HRV can only downgrade this, never upgrade it. This morning's early resting HR of 55 sits above the 52 relapse line. If it finalises above 52, or HRV reads under 64, book a doctor's check this week and stay on rest until you have been seen. If you feel unwell at all (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen sooner. The first run still needs medical clearance plus two consecutive clean mornings (resting HR ≤50, HRV ≥78, sleep ≥7 h). Today counts as the first only if resting HR finalises at 50 or lower, so Thursday Dec 3 is the earliest, and only if today and Thursday both clear: 20 min easy, flat, at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it.",
+      "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 55, so this plan is provisional, with gates. Early reads have finalised lower before (54 to 50 on Nov 22, 54 to 52 on Dec 1), so 55 is not yet a confirmed crossing, but it is the highest early read of this stretch. The restart could not start today whatever the final numbers: it needs two consecutive clean mornings, and Tuesday failed (HRV 70, resting HR 52). Resting HR has sat at 50–52 for five mornings against your 46–48 floor, with ATL at 0.0 since Oct 13: nothing in training explains it. HRV's 7-day average is 74, 13 under your ~87 baseline. CTL 7.4, form +7.4, 50 days since the last run: there is no fitness to protect, and rest costs nothing. Medical clearance remains the one gate the data cannot show.",
+      "wellness": {
+        "ctl": 7.4,
+        "atl": 0.0,
+        "form": 7.4,
+        "rampRate": -1.3,
         "hrv": null,
-        "restingHR": 54,
+        "restingHR": 55,
         "sleepSecs": null,
         "sleepScore": null,
         "sleepQuality": null,
