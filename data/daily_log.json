@@ -4,7 +4,7 @@
     "goal_time": "1:24-1:27 committed (1:20 dream, 1:22 stretch)",
     "race_date": "2026-10-31",
     "schema_note": "One object per day. `wellness` and `activity` are pulled metrics; `score`+`components` per DAY_SCORE.md; `entry` is the coach's read; `prediction`/`pred_half` is the projected half time. reviewed=false means routine-drafted, not yet human-amended.",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "scoring": "probability-change model (DAY_SCORE.md): score=ΔP(1:20), score_committed=ΔP(1:25) — INDEPENDENT trajectories that diverge (neither always higher); 60=neutral; equal-100 ceilings; magnitude discipline; green-recovery floor; decoupling weighted by run type; Pacific tz",
     "timezone": "athlete US Pacific (UTC-8/-7); Intervals stores UTC but start_date_local is Pacific; evening runs cross midnight UTC",
     "prob_model": "p_120/p_125 = P(hit goal if raced TODAY at current fitness) per DAY_SCORE.md. Both round to ~0% through base phase BY DESIGN — the live signal is pred_half falling toward the goal lines.",
@@ -6530,9 +6530,9 @@
     {
       "date": "2026-12-22",
       "dow": "Tue",
-      "status": "prescribed",
+      "status": "scored",
       "reviewed": false,
-      "provisional": true,
+      "provisional": false,
       "planned": "Conditional first run, solo, not the club; expect it to be a rest day. The run: 20 min easy on flat ground at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. No strides, no hills, no second session. Run it on HR, not pace: after ten weeks off, 140 may arrive at 6:45 or slower; if it forces a walk every few minutes, finish the 20 min as walk-run and stop there. Every condition is required: you have medical clearance, you feel well, and this morning finalises with resting HR ≤50, HRV ≥78 and sleep ≥7 h. Any one missing: rest instead, no running, no walking for exercise, steps under 7,500 and floors low. Sleep and HRV can only downgrade this, never upgrade it. If today misses, the clean-morning count restarts and Thursday Dec 24 is the earliest run, after a clean Wednesday and a clean Thursday. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen today. If the check has not happened, book it today, before the holiday closures.",
       "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 54, so this plan is provisional, with gates. Early reads this month have finalised between 4 lower and 1 higher (53 to 50 on Dec 21, 52 to 53 on Dec 18, 54 to 51 on Dec 13, 56 to 52 on Dec 8), so 54 points to a final 50–55: only the largest drop reaches the ≤50 gate, and the top of the range is the get-seen line. That is why rest is the likely outcome. The run stays on the table because Monday was a clean morning (HRV 79, resting HR 50, sleep 8h22m), and a second one today would meet the two-in-a-row bar. Monday passed narrowly, with resting HR on the gate and HRV 1 over it, so there is no margin to wave a near miss through. Clearance remains the open condition and is not visible in the data. CTL 4.6, form +4.6, 70 days since the last run: 20 min under HR 140 carries almost no load, and a two-day wait costs nothing measurable. Tuesday is club night, and a group speed session is the wrong first run after ten weeks off.",
       "wellness": {
@@ -6540,8 +6540,113 @@
         "atl": 0.0,
         "form": 4.6,
         "rampRate": -0.8,
+        "hrv": 75,
+        "restingHR": 48,
+        "sleepSecs": 31080,
+        "sleepScore": 94,
+        "sleepQuality": 1,
+        "vo2max": null,
+        "weight": null
+      },
+      "activity": null,
+      "score": 60,
+      "score_committed": 61,
+      "bar_phase": "taper",
+      "delta_p": "held, at neutral: a genuinely quiet day and an 8h38m night, but HRV 75 missed the 78 gate by 3; no run, seventieth day",
+      "p_120": 0.0,
+      "p_125": 0.01,
+      "pred_half": "1:31:30",
+      "prob_note": "Raced-today readout: no new fitness evidence, projection held at 1:31:30. CTL 4.6 against the 37.4 peak on Sep 6, 70 days since the last run. P(1:25) ~1%, P(1:20) ~0%. The hold reflects missing evidence, not a measurement: with every week off the true number keeps getting slower, and the next run is what re-anchors it.",
+      "entry": "No run recorded; seventieth day since the last run. The run was conditional on three gates plus clearance, and the morning missed one: HRV 75, 3 under the ≥78 gate, down 4 from Monday's 79 and 12 under your ~87 baseline. Rest was the correct outcome. The other two passed with room: resting HR finalised at 48 from an early 54, the top of your 46–48 floor, and sleep was 8h38m, score 94, quality 1, the longest night since Nov 24. Two of three, so Tuesday was not a clean morning and the count goes back to zero. The quiet day was kept in full: 6,881 steps against a 7,500 ceiling and 6 floors, down from 10,213 and 20. HRV 7-day average 77, down from 79. A near miss, not a relapse: neither escalation line was near. ATL 0.0 since Oct 13. CTL 4.6, form +4.6.",
+      "note_next": "Wednesday Dec 23: rest and another quiet day under 7,500 steps, floors low. Tuesday missed on HRV by 3, so Wednesday is at best the first clean morning. The earliest run is Thursday Dec 24, only if Wednesday and Thursday both clear (resting HR ≤50, HRV ≥78, sleep ≥7 h), you feel well and you have been cleared: solo, 20 min easy, flat, HR ceiling 140. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell, get seen today. Tell me what the check found, what happened on Oct 31, and what the next goal is so the plan can be reset.",
+      "stream_read": {
+        "_method": "no activity recorded — nothing to segment",
+        "activities": 0,
+        "verified": "Intervals returned no activity for 2026-12-22 Pacific (window 2026-12-10 to 2026-12-24 checked, UTC neighbours included); the 2026-10-13 club night remains the latest run on record.",
+        "rest_day": true,
+        "steps": 6881,
+        "floors_climbed": 6,
+        "gates_vs_prescription": "The prescription was a 20 min first run only if cleared, well, and all three morning gates passed; otherwise rest, steps under 7,500, floors low. HRV failed, so the rest branch applied. No run was recorded, steps were 619 under the ceiling and floors were 6: kept in full.",
+        "escalation_gates": "HRV 75 and resting HR 48, far from the 60 and 55 escalation lines. Neither fired.",
+        "restart_gates": "Resting HR 48 passed the ≤50 gate by 2. HRV 75 failed the ≥78 gate by 3. Sleep 8h38m (score 94, quality 1) passed the ≥7 h gate by 98 minutes. Two of three passed, so Tuesday was not a clean morning and the clean-morning count returns to zero. Medical clearance is not visible in the data.",
+        "on_feet": "6,881 steps and 6 floors, down from 10,213 and 20 on Monday. No training load in Intervals (ATL 0.0).",
+        "marker_pattern": "HRV 75, down 4 from 79, the morning after a 10,213-step day; resting HR 50 to 48. HRV fell slightly while resting HR and sleep both improved, so the three markers do not point the same way. HRV 7-day average 77 (78, 82, 63, 84, 79, 79, 75), down from 79.",
+        "early_read_note": "Early resting HR 54 finalised at 48, a 6 bpm drop, the largest noted this month. The December range is now 6 lower to 1 higher.",
+        "sleep_note": "8h38m, score 94, quality 1 (inverted scale: 1 is excellent). The longest night since Nov 24 (9h08m).",
+        "hrv_trend": [
+          61,
+          86,
+          86,
+          78,
+          82,
+          63,
+          84,
+          79,
+          79,
+          75
+        ],
+        "rhr_trend": [
+          51,
+          50,
+          48,
+          46,
+          48,
+          53,
+          50,
+          51,
+          50,
+          48
+        ],
+        "trend_dates": "2026-12-13 to 2026-12-22"
+      },
+      "components": [
+        {
+          "label": "No run — HRV gate missed, so rest was the correct call",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "Quiet day kept in full — 6,881 steps, 6 floors",
+          "delta": 2,
+          "cat": "raiser"
+        },
+        {
+          "label": "Sleep 8h38m, score 94, quality 1 — longest night since Nov 24",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "Resting HR 48, down 2 — back on the 46–48 floor",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "HRV 75 missed the 78 gate by 3 — clean-morning count back to zero",
+          "delta": -2,
+          "cat": "lowerer"
+        },
+        {
+          "label": "Seventieth day since the last run; CTL 4.6",
+          "delta": -3,
+          "cat": "lowerer"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "status": "prescribed",
+      "reviewed": false,
+      "provisional": true,
+      "planned": "Rest: no running, no strides, no walking for exercise; keep steps under 7,500 and floors low, as Tuesday did (6,881 and 6). Get to bed 8 h before you need to be up. Gates when the night syncs: sleep and HRV can only downgrade this, never upgrade it. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen today. The first run still needs medical clearance plus two consecutive clean mornings (resting HR ≤50, HRV ≥78, sleep ≥7 h). Tuesday missed on HRV by 3, so today is at best the first. If today clears, Thursday Dec 24 is the earliest run, only if Thursday clears too and you have been cleared: solo, 20 min easy, flat, at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. If the check has not happened, book it today, before the holiday closures.",
+      "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 47, so this plan is provisional, with gates. Early reads this month have finalised between 6 lower and 1 higher (54 to 48 on Dec 22, 53 to 50 on Dec 21, 52 to 53 on Dec 18), so 47 points to a final of 48 or lower: a pass on the ≤50 gate and well clear of the 55 line. Tuesday sets today: resting HR 48 and sleep 8h38m passed, HRV 75 missed by 3, so there is no clean morning to pair with this one and a run is off whatever the night shows. The direction is good: resting HR has gone 51, 50, 48 and now an early 47, and Tuesday had the fewest steps since Dec 20. HRV is the one marker lagging, at a 7-day average of 77 against a baseline of ~87, and another quiet day gives it the best chance. CTL 4.5, form +4.5, 71 days since the last run: a day's wait costs nothing measurable.",
+      "wellness": {
+        "ctl": 4.5,
+        "atl": 0.0,
+        "form": 4.5,
+        "rampRate": -0.8,
         "hrv": null,
-        "restingHR": 54,
+        "restingHR": 47,
         "sleepSecs": null,
         "sleepScore": null,
         "sleepQuality": null,
