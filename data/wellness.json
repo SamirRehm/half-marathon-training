@@ -144,5 +144,6 @@
 {"d":"2026-12-24","ctl":4.4,"atl":0.0,"ramp":-0.8,"hrv":79,"rhr":48,"sleepSecs":31140,"sleepScore":90,"sleepQ":1,"steps":5116},
 {"d":"2026-12-25","ctl":4.3,"atl":0.0,"ramp":-0.8,"hrv":83,"rhr":48,"sleepSecs":28620,"sleepScore":89,"sleepQ":2,"vo2max":55.0,"steps":13267},
 {"d":"2026-12-26","ctl":4.2,"atl":0.0,"ramp":-0.8,"hrv":83,"rhr":49,"sleepSecs":31020,"sleepScore":92,"sleepQ":1,"steps":6982},
-{"d":"2026-12-27","ctl":4.1,"atl":0.0,"ramp":-0.7,"rhr":50}
+{"d":"2026-12-27","ctl":4.1,"atl":0.0,"ramp":-0.7,"hrv":76,"rhr":47,"sleepSecs":24780,"sleepScore":82,"sleepQ":2,"vo2max":55.0,"steps":17768},
+{"d":"2026-12-28","ctl":4.0,"atl":0.0,"ramp":-0.7,"hrv":72,"rhr":51,"sleepSecs":25740,"sleepScore":84,"sleepQ":2,"steps":72}
 ]}

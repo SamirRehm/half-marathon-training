@@ -4,12 +4,12 @@
     "goal_time": "1:24-1:27 committed (1:20 dream, 1:22 stretch)",
     "race_date": "2026-10-31",
     "schema_note": "One object per day. `wellness` and `activity` are pulled metrics; `score`+`components` per DAY_SCORE.md; `entry` is the coach's read; `prediction`/`pred_half` is the projected half time. reviewed=false means routine-drafted, not yet human-amended.",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "scoring": "probability-change model (DAY_SCORE.md): score=ΔP(1:20), score_committed=ΔP(1:25) — INDEPENDENT trajectories that diverge (neither always higher); 60=neutral; equal-100 ceilings; magnitude discipline; green-recovery floor; decoupling weighted by run type; Pacific tz",
     "timezone": "athlete US Pacific (UTC-8/-7); Intervals stores UTC but start_date_local is Pacific; evening runs cross midnight UTC",
     "prob_model": "p_120/p_125 = P(hit goal if raced TODAY at current fitness) per DAY_SCORE.md. Both round to ~0% through base phase BY DESIGN — the live signal is pred_half falling toward the goal lines.",
     "model_version": "v8: two-invocation; full-resolution streams + Intervals interval structure; raced-today probability; Pacific tz",
-    "known_gaps": "2026-07-26 through 2026-09-14 (51 days) are unscored: the routine went dark after the Intervals.icu connector hit its free-plan API-call quota mid-backfill (found 2026-08-23, see git history). Real training continued per Intervals (CTL 27.8->peak 37.4 on Sep 6, incl. a 21.1km run Aug 30) but has had no deep stream read, so it isn't scored, and the Labor Day 1:20-checkpoint (Sep 5-7) was never formally evaluated. Needs a resolved API quota + dedicated backfill session, not an incremental daily catch-up. Remove this note once closed. | 2026-09-19 through 2026-10-15 (27 days) are likewise unscored: the routine did not run. Intervals shows 17 run activities and one cross-training session in that window (including a hard club session on Oct 13), none stream-read; the Sep 19 entry is left as a stale prescription. Wellness rows for the whole window were filled from Intervals. Needs a dedicated backfill session — the daily run only closes the previous day. | 2026-10-14 onward: possible activity-sync gap. Garmin VO2max values, which up to Oct 13 appeared only on run days, appear on 13 later days with no activity in Intervals (first Oct 25, latest Dec 25). Entries in this window that count days since the last run mean the last run on record. Check Garmin Connect against Intervals; if runs are missing, import them and backfill. Remove this note once resolved."
+    "known_gaps": "2026-07-26 through 2026-09-14 (51 days) are unscored: the routine went dark after the Intervals.icu connector hit its free-plan API-call quota mid-backfill (found 2026-08-23, see git history). Real training continued per Intervals (CTL 27.8->peak 37.4 on Sep 6, incl. a 21.1km run Aug 30) but has had no deep stream read, so it isn't scored, and the Labor Day 1:20-checkpoint (Sep 5-7) was never formally evaluated. Needs a resolved API quota + dedicated backfill session, not an incremental daily catch-up. Remove this note once closed. | 2026-09-19 through 2026-10-15 (27 days) are likewise unscored: the routine did not run. Intervals shows 17 run activities and one cross-training session in that window (including a hard club session on Oct 13), none stream-read; the Sep 19 entry is left as a stale prescription. Wellness rows for the whole window were filled from Intervals. Needs a dedicated backfill session — the daily run only closes the previous day. | 2026-10-14 onward: possible activity-sync gap. Garmin VO2max values, which up to Oct 13 appeared only on run days, appear on 14 later days with no activity in Intervals (first Oct 25, latest Dec 27). Entries in this window that count days since the last run mean the last run on record. Check Garmin Connect against Intervals; if runs are missing, import them and backfill. Remove this note once resolved."
   },
   "days": [
     {
@@ -7019,9 +7019,9 @@
     {
       "date": "2026-12-27",
       "dow": "Sun",
-      "status": "prescribed",
+      "status": "scored",
       "reviewed": false,
-      "provisional": true,
+      "provisional": false,
       "planned": "Conditional easy run, solo: 20 min on flat ground at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. No strides, no hills, and no Sunday long run. Run it only if you have medical clearance, feel well, did not run Saturday, and the morning finalises with HRV ≥78, resting HR ≤50 and sleep ≥7 h; check the watch before you go. Any one missing: rest, with ordinary movement. Sleep and HRV can only downgrade this, never upgrade it. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen today. If the check has not happened, book the first available appointment. Also, 2 minutes: open Garmin Connect and look for any run after Oct 13 that is missing from Intervals; if there is one, reconnect the sync and import the missing dates.",
       "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 50, so this plan is provisional, with gates. Early reads this month have finalised between 6 lower and 1 higher, so 50 points to a final of 44–51: a likely pass on the ≤50 gate. Thursday, Friday and Saturday were all clean, which more than meets the two-morning restart bar, and HRV has read 83 twice. Recovery is no longer what holds the run back; clearance is, and it is not visible in the data. The size stays at 20 min because the record shows 75 days since the last run and CTL 4.1. If Garmin holds runs that Intervals does not, that is too cautious, and the plan gets rebuilt from the real history. Until then a short run costs nothing.",
       "wellness": {
@@ -7029,11 +7029,108 @@
         "atl": 0.0,
         "form": 4.1,
         "rampRate": -0.7,
-        "hrv": null,
-        "restingHR": 50,
-        "sleepSecs": null,
-        "sleepScore": null,
-        "sleepQuality": null,
+        "hrv": 76,
+        "restingHR": 47,
+        "sleepSecs": 24780,
+        "sleepScore": 82,
+        "sleepQuality": 2,
+        "vo2max": 55.0,
+        "weight": null
+      },
+      "activity": null,
+      "score": 58,
+      "score_committed": 59,
+      "bar_phase": "taper",
+      "delta_p": "held, just under neutral: HRV 76 and sleep 6h53m both missed their gates narrowly; no run on record, but a VO2max value and 17,768 steps suggest one may be missing",
+      "p_120": 0.0,
+      "p_125": 0.01,
+      "pred_half": "1:32:30",
+      "prob_note": "Raced-today readout: held at 1:32:30. CTL 4.1 against the 37.4 peak on Sep 6, but runs may be missing from Intervals since Oct 13, so the figure stays put until a synced run re-anchors it. P(1:25) ~1%, P(1:20) ~0%, with a wider error than usual either way.",
+      "entry": "No run on record, but the day looks like it may have held one: a Garmin VO2max value of 55, 17,768 steps and 29 floors. That is the 14th day since Oct 13 with a VO2max value and no activity in Intervals. Without the file there is no distance, pace or heart rate to read, so nothing is credited and nothing is penalised. Two of the three gates missed: HRV 76 was 2 under the ≥78 gate and sleep, 6h53m, was 7 minutes short of 7 h. Resting HR 47 was at your floor. The prescription for that morning was therefore rest. These are small misses, not a warning sign. HRV 7-day average 78, from 79. CTL 4.1 and form +4.1 are only as good as the activity feed.",
+      "note_next": "Monday Dec 28: rest from running, ordinary movement. HRV 72 and resting HR 51 both miss the gates. The next chance for 20 min easy is Wednesday Dec 30, only after clean mornings Tuesday and Wednesday, and only if you have been cleared and feel well. Compare Garmin Connect with Intervals for any activity after Oct 13, starting with Sunday Dec 27. Tell me what the check found, what happened on Oct 31, and what the next goal is so the plan can be reset.",
+      "components": [
+        {
+          "label": "Resting HR 47, at the 46–48 floor",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "HRV 76 and sleep 6h53m, both just short of their gates",
+          "delta": -1,
+          "cat": "lowerer"
+        },
+        {
+          "label": "HRV 7-day average 78, from 79; below the ~87 baseline",
+          "delta": 0,
+          "cat": "context"
+        },
+        {
+          "label": "No run on record, but a VO2max value and 17,768 steps suggest one may be missing — not credited, not penalised",
+          "delta": 0,
+          "cat": "context"
+        },
+        {
+          "label": "Seventy-five days since the last run on record; CTL 4.1",
+          "delta": -2,
+          "cat": "lowerer"
+        }
+      ],
+      "stream_read": {
+        "_method": "no activity recorded in Intervals — nothing to segment",
+        "activities": 0,
+        "verified": "Intervals returned no activity for 2026-12-27 Pacific (window 2026-10-10 to 2026-12-29 checked, UTC neighbours included); the 2026-10-13 club night remains the latest run on record.",
+        "steps": 17768,
+        "floors_climbed": 29,
+        "possible_sync_gap": "VO2max 55 with no activity. The count is now 14 days since Oct 13: Oct 25, 27; Nov 7, 9, 10, 14, 28, 29; Dec 1, 5, 6, 19, 25, 27. Steps on those days ran 10,121 to 30,832. This is strong circumstantial evidence of unsynced activities, not proof.",
+        "gates_vs_prescription": "The prescription was a conditional 20 min easy run, or rest if any gate was missed. Two gates missed, so rest applied. Whether a run was done cannot be read.",
+        "escalation_gates": "HRV 76 and resting HR 47, clear of the 60 and 55 escalation lines. Neither fired.",
+        "restart_gates": "Resting HR 47 passed the ≤50 gate by 3. HRV 76 missed the ≥78 gate by 2. Sleep 6h53m missed the ≥7 h gate by 7 minutes. One of three, ending a run of three clean mornings. Medical clearance is not visible in the data.",
+        "early_read_note": "Early resting HR 50 finalised at 47, a 3 bpm drop. The December range stays at 6 lower to 1 higher.",
+        "hrv_trend": [
+          63,
+          84,
+          79,
+          79,
+          75,
+          72,
+          79,
+          83,
+          83,
+          76
+        ],
+        "rhr_trend": [
+          53,
+          50,
+          51,
+          50,
+          48,
+          47,
+          48,
+          48,
+          49,
+          47
+        ],
+        "trend_dates": "2026-12-18 to 2026-12-27"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "status": "prescribed",
+      "reviewed": false,
+      "provisional": false,
+      "planned": "Rest from running. Ordinary movement: up to 30 min relaxed walking is fine, HR ceiling 120, no pace target. No strides, no hills. The next run, when it comes, is 20 min easy, solo, on flat ground at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. Earliest day is Wednesday Dec 30, only if Tuesday and Wednesday both read HRV ≥78, resting HR ≤50 and sleep ≥7 h, you have medical clearance and you feel well. If you feel unwell today (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), get seen today. If the check has not happened, book the first available appointment. Also, 2 minutes: open Garmin Connect and look at Sunday Dec 27. If there is a run there, Intervals is missing it; reconnect the Garmin sync and import everything after Oct 13.",
+      "plan_rationale": "Two of three gates missed this morning. HRV is 72, 6 under the ≥78 gate and well below your ~87 baseline, down from 83 on Saturday. Resting HR is 51, 1 over the ≤50 gate and 4 up on Sunday. Sleep passed at 7h09m, score 84, quality 2. That is a second missed morning in a row, so the two-clean-morning count restarts. It is a mild dip, far from the 60 and 55 escalation lines, and it follows a 17,768-step Sunday. Rest is right on either reading of the record: if Sunday held a run, today is the recovery day; if it did not, the morning says wait. No Tuesday club this week: with 76 days since the last run on record and CTL 4.0, a club session is too much, and if the missing runs exist, the plan should be rebuilt from them first.",
+      "wellness": {
+        "ctl": 4.0,
+        "atl": 0.0,
+        "form": 4.0,
+        "rampRate": -0.7,
+        "hrv": 72,
+        "restingHR": 51,
+        "sleepSecs": 25740,
+        "sleepScore": 84,
+        "sleepQuality": 2,
         "vo2max": null,
         "weight": null
       },
