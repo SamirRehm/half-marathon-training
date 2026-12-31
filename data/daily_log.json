@@ -4,7 +4,7 @@
     "goal_time": "1:24-1:27 committed (1:20 dream, 1:22 stretch)",
     "race_date": "2026-10-31",
     "schema_note": "One object per day. `wellness` and `activity` are pulled metrics; `score`+`components` per DAY_SCORE.md; `entry` is the coach's read; `prediction`/`pred_half` is the projected half time. reviewed=false means routine-drafted, not yet human-amended.",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "scoring": "probability-change model (DAY_SCORE.md): score=ΔP(1:20), score_committed=ΔP(1:25) — INDEPENDENT trajectories that diverge (neither always higher); 60=neutral; equal-100 ceilings; magnitude discipline; green-recovery floor; decoupling weighted by run type; Pacific tz",
     "timezone": "athlete US Pacific (UTC-8/-7); Intervals stores UTC but start_date_local is Pacific; evening runs cross midnight UTC",
     "prob_model": "p_120/p_125 = P(hit goal if raced TODAY at current fitness) per DAY_SCORE.md. Both round to ~0% through base phase BY DESIGN — the live signal is pred_half falling toward the goal lines.",
@@ -7314,9 +7314,9 @@
     {
       "date": "2026-12-30",
       "dow": "Wed",
-      "status": "prescribed",
+      "status": "scored",
       "reviewed": false,
-      "provisional": true,
+      "provisional": false,
       "planned": "Rest from running. Ordinary movement: up to 30 min relaxed walking is fine, HR ceiling 120, no pace target. No strides, no hills. Gates when the night syncs: sleep and HRV can only downgrade this, never upgrade it. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), skip the walk and get seen today. The next run is 20 min easy, solo, on flat ground at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. Earliest day is Thursday Dec 31, only if today and Thursday both finalise with HRV ≥78, resting HR ≤50 and sleep ≥7 h, you have medical clearance and you feel well. If the check has not happened, book the first available appointment. Also, 2 minutes: compare Garmin Connect with Intervals for Sunday Dec 27. If Garmin shows a run there, reconnect the sync and import everything after Oct 13.",
       "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 48, so this plan is provisional, with gates. The decision does not wait on them: Tuesday missed on HRV (71), and a restart needs two clean mornings in a row, so today is at best the first. The early signs are good. Resting HR finalised at 47 on Tuesday, and early reads this month have finalised between 6 lower and 1 higher, so 48 points to a final of 42–49, a likely pass on the ≤50 gate. HRV is the number to watch: 83, 76, 72, 71 over the last four mornings, with a 7-day average of 77 against your ~87 baseline. On the record it is 78 days since the last run and CTL is 3.8, so one more easy day costs nothing measurable. If Garmin holds runs that Intervals does not, the plan gets rebuilt from the real history.",
       "wellness": {
@@ -7324,8 +7324,110 @@
         "atl": 0.0,
         "form": 3.8,
         "rampRate": -0.7,
-        "hrv": null,
+        "hrv": 74,
         "restingHR": 48,
+        "sleepSecs": 27780,
+        "sleepScore": 84,
+        "sleepQuality": 2,
+        "vo2max": null,
+        "weight": null
+      },
+      "activity": null,
+      "score": 59,
+      "score_committed": 60,
+      "bar_phase": "taper",
+      "delta_p": "held, at neutral: a rest day taken as prescribed; no run on record and no sign of an unsynced one",
+      "p_120": 0.0,
+      "p_125": 0.01,
+      "pred_half": "1:32:30",
+      "prob_note": "Raced-today readout: held at 1:32:30. CTL 3.8 against the 37.4 peak on Sep 6, but runs may be missing from Intervals since Oct 13, so the figure stays put until a synced run re-anchors it. P(1:25) ~1%, P(1:20) ~0%, with a wider error than usual either way.",
+      "entry": "No run on record, and nothing hints at a missing one: no Garmin VO2max value, 6,490 steps, 5 floors. Rest was the prescription and the data matches it. Two of the three gates passed. Resting HR held at 48, inside your 46–48 floor. Sleep was 7h43m, score 84, quality 2, the longest since Saturday. HRV was the miss again: 74, 4 under the ≥78 gate and 13 under your ~87 baseline. It is up 3 from Tuesday, the first rise after 83, 76, 72, 71. One small rise is not yet a trend. HRV 7-day average 77, unchanged. Wednesday does not count as a clean morning, so Thursday cannot be a run day. CTL 3.8 and form +3.8 are only as good as the activity feed.",
+      "note_next": "Thursday Dec 31: rest from running, ordinary movement, whatever the morning reads. The earliest run is Friday Jan 1, 20 min easy with an HR ceiling of 140, only if Thursday and Friday both clear (HRV ≥78, resting HR ≤50, sleep ≥7 h), you have been cleared and you feel well. Compare Garmin Connect with Intervals for any activity after Oct 13, starting with Sunday Dec 27. Tell me what the check found, what happened on Oct 31, and what the next goal is so the plan can be reset.",
+      "components": [
+        {
+          "label": "Rest taken as prescribed; ordinary movement, 6,490 steps",
+          "delta": 2,
+          "cat": "raiser"
+        },
+        {
+          "label": "Resting HR 48, on the 46–48 floor; sleep 7h43m",
+          "delta": 1,
+          "cat": "raiser"
+        },
+        {
+          "label": "HRV 74, up 3 but still 4 under the gate, with no recorded load behind it",
+          "delta": -2,
+          "cat": "lowerer"
+        },
+        {
+          "label": "HRV 7-day average 77, unchanged; below the ~87 baseline",
+          "delta": 0,
+          "cat": "context"
+        },
+        {
+          "label": "No VO2max value and 6,490 steps — no sign of an unsynced run",
+          "delta": 0,
+          "cat": "context"
+        },
+        {
+          "label": "Seventy-eight days since the last run on record; CTL 3.8",
+          "delta": -2,
+          "cat": "lowerer"
+        }
+      ],
+      "stream_read": {
+        "_method": "no activity recorded in Intervals — nothing to segment",
+        "activities": 0,
+        "verified": "Intervals returned no activity for 2026-12-30 Pacific (window 2026-10-08 to 2027-01-01 checked, UTC neighbours included); the 2026-10-13 club night remains the latest run on record.",
+        "steps": 6490,
+        "floors_climbed": 5,
+        "possible_sync_gap": "No VO2max value on this date, so no sign of an unsynced run. The count stays at 14 days since Oct 13 with a VO2max value and no activity, the latest Dec 27.",
+        "gates_vs_prescription": "The prescription was rest from running, with up to 30 min relaxed walking. No run or walk was recorded as an activity.",
+        "escalation_gates": "HRV 74 and resting HR 48, clear of the 60 and 55 escalation lines. Neither fired.",
+        "restart_gates": "Resting HR 48 passed the ≤50 gate by 2. Sleep 7h43m passed the ≥7 h gate by 43 minutes. HRV 74 missed the ≥78 gate by 4. Two of three, so not a clean morning. Medical clearance is not visible in the data.",
+        "early_read_note": "Early resting HR 48 finalised at 48. The December range stays at 6 lower to 1 higher.",
+        "hrv_trend": [
+          79,
+          75,
+          72,
+          79,
+          83,
+          83,
+          76,
+          72,
+          71,
+          74
+        ],
+        "rhr_trend": [
+          50,
+          48,
+          47,
+          48,
+          48,
+          49,
+          47,
+          51,
+          47,
+          48
+        ],
+        "trend_dates": "2026-12-21 to 2026-12-30"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "status": "prescribed",
+      "reviewed": false,
+      "provisional": true,
+      "planned": "Rest from running. Ordinary movement: up to 30 min relaxed walking at 10–12 min/km is fine, HR ceiling 120. No strides, no hills. Gates when the night syncs: sleep and HRV can only downgrade this, never upgrade it. If HRV reads under 60, resting HR finalises at 55 or higher, or you feel unwell (fever, sore throat, chest tightness, breathlessness, palpitations, unusual tiredness), skip the walk and get seen today. The next run is 20 min easy, solo, on flat ground at 6:15–6:45/km with an HR ceiling of 140, walking 30 s whenever you cross it. Earliest day is Friday Jan 1, only if today and Friday both finalise with HRV ≥78, resting HR ≤50 and sleep ≥7 h, you have medical clearance and you feel well. If the check has not happened, book the first available appointment. Also, 2 minutes: compare Garmin Connect with Intervals for Sunday Dec 27. If Garmin shows a run there, reconnect the sync and import everything after Oct 13.",
+      "plan_rationale": "This morning's HRV and sleep have not synced yet. The row carries load figures and an early resting HR of 51, so this plan is provisional, with gates. The decision does not wait on them: Wednesday missed on HRV (74), and a restart needs two clean mornings in a row, so today is at best the first. Early reads this month have finalised between 6 lower and 1 higher, so 51 points to a final of 45–52, a probable but not certain pass on the ≤50 gate. HRV is the number to watch: 83, 76, 72, 71, 74 over the last five mornings, with a 7-day average of 77 against your ~87 baseline. A short night tonight would cost Friday its chance, so sleep of 7 h or more is the useful work today. On the record it is 79 days since the last run and CTL is 3.7, so one more easy day costs nothing measurable. If Garmin holds runs that Intervals does not, the plan gets rebuilt from the real history.",
+      "wellness": {
+        "ctl": 3.7,
+        "atl": 0.0,
+        "form": 3.7,
+        "rampRate": -0.7,
+        "hrv": null,
+        "restingHR": 51,
         "sleepSecs": null,
         "sleepScore": null,
         "sleepQuality": null,
