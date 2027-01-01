@@ -148,5 +148,6 @@
 {"d":"2026-12-28","ctl":4.0,"atl":0.0,"ramp":-0.7,"hrv":72,"rhr":51,"sleepSecs":25740,"sleepScore":84,"sleepQ":2,"steps":9029},
 {"d":"2026-12-29","ctl":3.9,"atl":0.0,"ramp":-0.7,"hrv":71,"rhr":47,"sleepSecs":26640,"sleepScore":87,"sleepQ":2,"steps":4287},
 {"d":"2026-12-30","ctl":3.8,"atl":0.0,"ramp":-0.7,"hrv":74,"rhr":48,"sleepSecs":27780,"sleepScore":84,"sleepQ":2,"steps":6490},
-{"d":"2026-12-31","ctl":3.7,"atl":0.0,"ramp":-0.7,"rhr":51}
+{"d":"2026-12-31","ctl":3.7,"atl":0.0,"ramp":-0.7,"hrv":81,"rhr":48,"sleepSecs":28860,"sleepScore":89,"sleepQ":2,"steps":9521},
+{"d":"2027-01-01","ctl":3.6,"atl":0.0,"ramp":-0.7,"rhr":49,"steps":8}
 ]}
